@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Topic | Nursing Reviewer</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,700&family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <nav><a href="index.html">Home</a><a href="topics.html">All topics</a></nav>
+  <h1 id="title"></h1>
+  <p class="tag" id="sub"></p>
+  <section class="card" id="review">
+    <h3>Contents of this file</h3>
+    <ul id="contents"></ul>
+    <h3>Key facts</h3>
+    <div class="scroll"><table id="facts"></table></div>
+    <p><button class="btn" id="start">Start 100-item quiz</button></p>
+  </section>
+  <section class="card" id="quiz" hidden>
+    <div class="tag" id="count"></div>
+    <div class="bar"><i id="fill"></i></div>
+    <div class="q" id="q"></div>
+    <div id="opts"></div>
+    <p><button class="btn" id="next" hidden>Next</button></p>
+  </section>
+</div>
+<script src="data.js"></script>
+<script src="quiz.js"></script>
+</body>
+</html>
